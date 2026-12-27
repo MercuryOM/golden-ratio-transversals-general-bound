@@ -1,0 +1,7 @@
+PASS same geometric kernel apart from optional validation and threshold
+refine PASS domains 46184 nodes 901453 depth 36 levels 18496 6832 4896 5576 3248 3320 2712 848 216 40 0 
+hole PASS outside; retained 211 domains 36229 nodes 323934 depth 36 levels 18496 6984 4928 4552 952 424 104 0 0 0 0 
+shell DONE retained 903 domains 6452 nodes 172362 depth 36 levels 364 1728 4360
+Envelope denominators 512 [(432, 444), (-296, -250), (484, 512)]
+Half-diameter bins [(432, 21), (433, 44), (434, 118), (435, 138), (436, 171), (437, 120), (438, 80), (439, 69), (440, 55), (441, 51), (442, 24), (443, 12)]
+PASS rational control, width squared 9987003089284/3814697265625 retained (435, -270, 511)
