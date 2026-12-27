@@ -1,0 +1,18 @@
+inner grid 268435456 threshold 434337691 incoming 903
+level 9 boxes 903 nodes 108612 depth 33 split 335 local 0
+level 10 boxes 2680 nodes 224533 depth 39 split 596 local 0
+level 11 boxes 4768 nodes 329464 depth 46 split 726 local 0
+level 12 boxes 5808 nodes 378767 depth 48 split 742 local 0
+level 13 boxes 5936 nodes 363356 depth 50 split 654 local 0
+level 14 boxes 5232 nodes 343655 depth 50 split 527 local 0
+level 15 boxes 4216 nodes 431882 depth 50 split 472 local 0
+level 16 boxes 3776 nodes 429086 depth 50 split 494 local 0
+level 17 boxes 3952 nodes 408904 depth 50 split 475 local 5
+level 18 boxes 3800 nodes 395886 depth 50 split 378 local 264
+level 19 boxes 3024 nodes 335522 depth 50 split 301 local 1234
+level 20 boxes 2408 nodes 265796 depth 34 split 207 local 275
+level 21 boxes 1656 nodes 191934 depth 35 split 174 local 232
+level 22 boxes 1392 nodes 142291 depth 37 split 90 local 381
+level 23 boxes 720 nodes 46944 depth 36 split 15 local 181
+level 24 boxes 120 nodes 876 depth 33 split 0 local 0
+INNER PASS boxes 50391 nodes 4397508 local 2572 unresolved 0

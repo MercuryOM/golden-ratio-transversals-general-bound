@@ -1,0 +1,5 @@
+PASS outer input 18496 boxes 42672 split 3022 closed 38747 sent 903 visits 497188 local 0
+closed by level [(5, 17623), (6, 6350), (7, 4287), (8, 5616), (9, 4356), (10, 411), (11, 104)]
+Regular instance enters local lemma in (18, 222993, -137818, 262143) visits 47 local calls 2
+PASS inner input 903 boxes 50391 split 6186 closed 44205 sent 0 visits 4397508 local 2572
+closed by level [(9, 568), (10, 2084), (11, 4042), (12, 5066), (13, 5282), (14, 4705), (15, 3744), (16, 3282), (17, 3477), (18, 3422), (19, 2723), (20, 2201), (21, 1482), (22, 1302), (23, 705), (24, 120)]
